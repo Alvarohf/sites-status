@@ -12,8 +12,8 @@
     "uptimeYear": "99.86%",
     "time": 112,
     "timeDay": 85,
-    "timeWeek": 87,
-    "timeMonth": 103,
+    "timeWeek": 90,
+    "timeMonth": 104,
     "timeYear": 107,
     "dailyMinutesDown": {
       "2025-12-22": 41,
@@ -36,11 +36,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.84%",
     "uptimeYear": "97.75%",
-    "time": 1304,
-    "timeDay": 873,
-    "timeWeek": 1105,
-    "timeMonth": 1210,
-    "timeYear": 1219,
+    "time": 1302,
+    "timeDay": 448,
+    "timeWeek": 873,
+    "timeMonth": 1169,
+    "timeYear": 1215,
     "dailyMinutesDown": {
       "2026-08-02": 386,
       "2026-08-03": 337,
@@ -99,7 +99,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/xn--caadaespinar-bhb.com.ico",
     "slug": "canada-el-espinar",
     "status": "down",
-    "uptime": "20.41%",
+    "uptime": "20.39%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -110,7 +110,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-04": 15,
+      "2026-12-05": 400,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -473,8 +474,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   },
   {
@@ -488,11 +488,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.86%",
     "uptimeYear": "97.68%",
-    "time": 548,
-    "timeDay": 439,
+    "time": 545,
+    "timeDay": 246,
     "timeWeek": 637,
-    "timeMonth": 405,
-    "timeYear": 501,
+    "timeMonth": 389,
+    "timeYear": 498,
     "dailyMinutesDown": {
       "2026-07-27": 175,
       "2026-07-28": 619,
