@@ -8,12 +8,12 @@
     "uptime": "99.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.00%",
+    "uptimeMonth": "99.73%",
     "uptimeYear": "99.86%",
     "time": 112,
     "timeDay": 111,
-    "timeWeek": 99,
-    "timeMonth": 102,
+    "timeWeek": 102,
+    "timeMonth": 93,
     "timeYear": 101,
     "dailyMinutesDown": {
       "2025-12-22": 41,
@@ -30,19 +30,19 @@
     "url": "https://planetafascinante.com",
     "icon": "https://icons.duckduckgo.com/ip3/planetafascinante.com.ico",
     "slug": "planeta-fascinante",
-    "status": "up",
-    "uptime": "99.51%",
-    "uptimeDay": "80.77%",
-    "uptimeWeek": "92.25%",
-    "uptimeMonth": "97.97%",
-    "uptimeYear": "97.63%",
+    "status": "down",
+    "uptime": "99.52%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "92.20%",
+    "uptimeMonth": "97.96%",
+    "uptimeYear": "97.65%",
     "time": 1236,
-    "timeDay": 516,
-    "timeWeek": 396,
-    "timeMonth": 874,
-    "timeYear": 1192,
+    "timeDay": 507,
+    "timeWeek": 411,
+    "timeMonth": 857,
+    "timeYear": 1191,
     "dailyMinutesDown": {
-      "2026-08-02": 253,
+      "2026-08-02": 117,
       "2026-08-03": 337,
       "2026-08-04": 206,
       "2026-08-05": 451,
@@ -91,7 +91,8 @@
       "2026-10-25": 427,
       "2026-11-09": 403,
       "2026-11-20": 107,
-      "2026-12-14": 781
+      "2026-12-14": 781,
+      "2026-12-16": 5
     }
   },
   {
@@ -111,7 +112,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1133,
+      "2026-12-16": 480,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -474,8 +476,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -483,19 +484,18 @@
     "url": "https://overtips.es",
     "icon": "https://icons.duckduckgo.com/ip3/overtips.es.ico",
     "slug": "overtips",
-    "status": "up",
-    "uptime": "99.44%",
-    "uptimeDay": "80.76%",
-    "uptimeWeek": "92.30%",
+    "status": "down",
+    "uptime": "99.47%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "92.29%",
     "uptimeMonth": "97.99%",
-    "uptimeYear": "97.57%",
+    "uptimeYear": "97.68%",
     "time": 531,
-    "timeDay": 499,
-    "timeWeek": 345,
-    "timeMonth": 402,
+    "timeDay": 569,
+    "timeWeek": 361,
+    "timeMonth": 411,
     "timeYear": 474,
     "dailyMinutesDown": {
-      "2026-07-28": 619,
       "2026-07-29": 139,
       "2026-07-30": 87,
       "2026-07-31": 51,
@@ -548,7 +548,8 @@
       "2026-10-25": 112,
       "2026-11-09": 398,
       "2026-11-20": 102,
-      "2026-12-14": 777
+      "2026-12-14": 777,
+      "2026-12-16": 0
     }
   }
 ]
