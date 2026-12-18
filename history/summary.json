@@ -11,9 +11,9 @@
     "uptimeMonth": "99.73%",
     "uptimeYear": "99.86%",
     "time": 111,
-    "timeDay": 78,
+    "timeDay": 93,
     "timeWeek": 97,
-    "timeMonth": 92,
+    "timeMonth": 93,
     "timeYear": 101,
     "dailyMinutesDown": {
       "2025-12-22": 41,
@@ -32,14 +32,14 @@
     "slug": "planeta-fascinante",
     "status": "down",
     "uptime": "99.51%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "90.94%",
-    "uptimeMonth": "97.67%",
-    "uptimeYear": "97.64%",
+    "uptimeDay": "89.50%",
+    "uptimeWeek": "89.49%",
+    "uptimeMonth": "97.34%",
+    "uptimeYear": "97.61%",
     "time": 1234,
-    "timeDay": 226,
+    "timeDay": 0,
     "timeWeek": 406,
-    "timeMonth": 806,
+    "timeMonth": 773,
     "timeYear": 1188,
     "dailyMinutesDown": {
       "2026-08-02": 56,
@@ -93,7 +93,7 @@
       "2026-11-20": 107,
       "2026-12-14": 781,
       "2026-12-16": 127,
-      "2026-12-18": 5
+      "2026-12-18": 151
     }
   },
   {
@@ -102,7 +102,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/xn--caadaespinar-bhb.com.ico",
     "slug": "canada-el-espinar",
     "status": "down",
-    "uptime": "20.25%",
+    "uptime": "20.24%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -113,7 +113,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-18": 124,
+      "2026-12-18": 270,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -486,15 +486,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/overtips.es.ico",
     "slug": "overtips",
     "status": "down",
-    "uptime": "99.47%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "91.08%",
-    "uptimeMonth": "97.71%",
-    "uptimeYear": "97.68%",
+    "uptime": "99.46%",
+    "uptimeDay": "89.86%",
+    "uptimeWeek": "89.64%",
+    "uptimeMonth": "97.38%",
+    "uptimeYear": "97.65%",
     "time": 496,
-    "timeDay": 190,
+    "timeDay": 0,
     "timeWeek": 333,
-    "timeMonth": 403,
+    "timeMonth": 381,
     "timeYear": 470,
     "dailyMinutesDown": {
       "2026-07-29": 52,
@@ -551,7 +551,7 @@
       "2026-11-20": 102,
       "2026-12-14": 777,
       "2026-12-16": 122,
-      "2026-12-18": 0
+      "2026-12-18": 146
     }
   }
 ]
