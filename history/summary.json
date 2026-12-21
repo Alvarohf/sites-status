@@ -30,17 +30,17 @@
     "url": "https://planetafascinante.com",
     "icon": "https://icons.duckduckgo.com/ip3/planetafascinante.com.ico",
     "slug": "planeta-fascinante",
-    "status": "down",
-    "uptime": "99.48%",
-    "uptimeDay": "92.38%",
-    "uptimeWeek": "80.59%",
-    "uptimeMonth": "95.53%",
-    "uptimeYear": "97.48%",
-    "time": 1221,
-    "timeDay": 254,
-    "timeWeek": 387,
-    "timeMonth": 683,
-    "timeYear": 1182,
+    "status": "up",
+    "uptime": "99.47%",
+    "uptimeDay": "71.30%",
+    "uptimeWeek": "77.58%",
+    "uptimeMonth": "94.84%",
+    "uptimeYear": "97.43%",
+    "time": 1220,
+    "timeDay": 259,
+    "timeWeek": 375,
+    "timeMonth": 670,
+    "timeYear": 1181,
     "dailyMinutesDown": {
       "2026-08-03": 165,
       "2026-08-04": 206,
@@ -94,7 +94,7 @@
       "2026-12-16": 127,
       "2026-12-18": 301,
       "2026-12-19": 638,
-      "2026-12-21": 110
+      "2026-12-21": 413
     }
   },
   {
@@ -114,7 +114,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-21": 278,
+      "2026-12-21": 583,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -486,16 +486,16 @@
     "url": "https://overtips.es",
     "icon": "https://icons.duckduckgo.com/ip3/overtips.es.ico",
     "slug": "overtips",
-    "status": "down",
-    "uptime": "99.43%",
-    "uptimeDay": "92.74%",
-    "uptimeWeek": "80.83%",
-    "uptimeMonth": "95.59%",
-    "uptimeYear": "97.51%",
+    "status": "up",
+    "uptime": "99.42%",
+    "uptimeDay": "71.64%",
+    "uptimeWeek": "77.82%",
+    "uptimeMonth": "94.90%",
+    "uptimeYear": "97.45%",
     "time": 493,
-    "timeDay": 196,
-    "timeWeek": 286,
-    "timeMonth": 370,
+    "timeDay": 175,
+    "timeWeek": 273,
+    "timeMonth": 363,
     "timeYear": 462,
     "dailyMinutesDown": {
       "2026-07-31": 51,
@@ -552,7 +552,7 @@
       "2026-12-16": 122,
       "2026-12-18": 296,
       "2026-12-19": 633,
-      "2026-12-21": 105
+      "2026-12-21": 408
     }
   }
 ]
