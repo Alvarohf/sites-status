@@ -12,7 +12,7 @@
     "uptimeYear": "99.86%",
     "time": 111,
     "timeDay": 116,
-    "timeWeek": 92,
+    "timeWeek": 93,
     "timeMonth": 95,
     "timeYear": 100,
     "dailyMinutesDown": {
@@ -29,16 +29,16 @@
     "url": "https://planetafascinante.com",
     "icon": "https://icons.duckduckgo.com/ip3/planetafascinante.com.ico",
     "slug": "planeta-fascinante",
-    "status": "down",
-    "uptime": "99.42%",
-    "uptimeDay": "20.55%",
-    "uptimeWeek": "69.15%",
-    "uptimeMonth": "91.12%",
-    "uptimeYear": "97.16%",
-    "time": 1218,
-    "timeDay": 515,
-    "timeWeek": 371,
-    "timeMonth": 616,
+    "status": "up",
+    "uptime": "99.39%",
+    "uptimeDay": "17.08%",
+    "uptimeWeek": "62.66%",
+    "uptimeMonth": "89.34%",
+    "uptimeYear": "97.01%",
+    "time": 1217,
+    "timeDay": 370,
+    "timeWeek": 342,
+    "timeMonth": 604,
     "timeYear": 1176,
     "dailyMinutesDown": {
       "2026-08-04": 146,
@@ -94,7 +94,7 @@
       "2026-12-19": 638,
       "2026-12-21": 681,
       "2026-12-22": 1177,
-      "2026-12-23": 186
+      "2026-12-23": 967
     }
   },
   {
@@ -103,7 +103,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/xn--caadaespinar-bhb.com.ico",
     "slug": "canada-el-espinar",
     "status": "down",
-    "uptime": "20.19%",
+    "uptime": "20.18%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -114,7 +114,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 432,
+      "2026-12-23": 1213,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -486,16 +486,16 @@
     "url": "https://overtips.es",
     "icon": "https://icons.duckduckgo.com/ip3/overtips.es.ico",
     "slug": "overtips",
-    "status": "down",
-    "uptime": "99.35%",
-    "uptimeDay": "21.24%",
-    "uptimeWeek": "69.49%",
-    "uptimeMonth": "91.21%",
-    "uptimeYear": "97.17%",
+    "status": "up",
+    "uptime": "99.32%",
+    "uptimeDay": "17.41%",
+    "uptimeWeek": "62.95%",
+    "uptimeMonth": "89.42%",
+    "uptimeYear": "97.02%",
     "time": 492,
-    "timeDay": 572,
-    "timeWeek": 259,
-    "timeMonth": 372,
+    "timeDay": 371,
+    "timeWeek": 249,
+    "timeMonth": 366,
     "timeYear": 459,
     "dailyMinutesDown": {
       "2026-08-01": 46,
@@ -553,7 +553,7 @@
       "2026-12-19": 633,
       "2026-12-21": 671,
       "2026-12-22": 1172,
-      "2026-12-23": 181
+      "2026-12-23": 962
     }
   }
 ]
