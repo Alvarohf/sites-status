@@ -11,10 +11,10 @@
     "uptimeMonth": "99.73%",
     "uptimeYear": "99.86%",
     "time": 111,
-    "timeDay": 133,
-    "timeWeek": 91,
+    "timeDay": 125,
+    "timeWeek": 92,
     "timeMonth": 94,
-    "timeYear": 101,
+    "timeYear": 100,
     "dailyMinutesDown": {
       "2026-01-05": 31,
       "2026-07-29": 197,
@@ -29,17 +29,17 @@
     "url": "https://planetafascinante.com",
     "icon": "https://icons.duckduckgo.com/ip3/planetafascinante.com.ico",
     "slug": "planeta-fascinante",
-    "status": "down",
-    "uptime": "99.46%",
-    "uptimeDay": "59.24%",
-    "uptimeWeek": "80.45%",
-    "uptimeMonth": "93.72%",
-    "uptimeYear": "97.36%",
-    "time": 1219,
-    "timeDay": 371,
-    "timeWeek": 370,
-    "timeMonth": 641,
-    "timeYear": 1179,
+    "status": "up",
+    "uptime": "99.42%",
+    "uptimeDay": "18.31%",
+    "uptimeWeek": "69.20%",
+    "uptimeMonth": "91.13%",
+    "uptimeYear": "97.15%",
+    "time": 1218,
+    "timeDay": 497,
+    "timeWeek": 371,
+    "timeMonth": 637,
+    "timeYear": 1177,
     "dailyMinutesDown": {
       "2026-08-04": 206,
       "2026-08-05": 451,
@@ -93,7 +93,8 @@
       "2026-12-18": 301,
       "2026-12-19": 638,
       "2026-12-21": 681,
-      "2026-12-22": 224
+      "2026-12-22": 1177,
+      "2026-12-23": 181
     }
   },
   {
@@ -102,7 +103,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/xn--caadaespinar-bhb.com.ico",
     "slug": "canada-el-espinar",
     "status": "down",
-    "uptime": "20.20%",
+    "uptime": "20.19%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -113,7 +114,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-22": 488,
+      "2026-12-23": 181,
+      "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -476,8 +478,7 @@
       "2025-12-27": 1440,
       "2025-12-26": 1440,
       "2025-12-25": 1440,
-      "2025-12-24": 1440,
-      "2025-12-23": 1440
+      "2025-12-24": 1440
     }
   },
   {
@@ -485,17 +486,17 @@
     "url": "https://overtips.es",
     "icon": "https://icons.duckduckgo.com/ip3/overtips.es.ico",
     "slug": "overtips",
-    "status": "down",
-    "uptime": "99.40%",
-    "uptimeDay": "59.91%",
-    "uptimeWeek": "80.74%",
-    "uptimeMonth": "93.79%",
-    "uptimeYear": "97.37%",
+    "status": "up",
+    "uptime": "99.35%",
+    "uptimeDay": "18.63%",
+    "uptimeWeek": "69.49%",
+    "uptimeMonth": "91.21%",
+    "uptimeYear": "97.16%",
     "time": 492,
-    "timeDay": 221,
+    "timeDay": 430,
     "timeWeek": 259,
-    "timeMonth": 360,
-    "timeYear": 461,
+    "timeMonth": 367,
+    "timeYear": 459,
     "dailyMinutesDown": {
       "2026-08-01": 94,
       "2026-08-02": 367,
@@ -551,7 +552,8 @@
       "2026-12-18": 296,
       "2026-12-19": 633,
       "2026-12-21": 671,
-      "2026-12-22": 219
+      "2026-12-22": 1172,
+      "2026-12-23": 181
     }
   }
 ]
